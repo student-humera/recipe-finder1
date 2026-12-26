@@ -6,7 +6,7 @@ function MealCard({ meal, isFavorite, onToggleFavorite }) {
       <img src={meal.strMealThumb}
         alt={meal.strMeal}
         width='200'
-        className='h-90 rounded-xl object-cover auto-fit w-full'
+        className='h-90 rounded-xl object-cover w-full'
       />
 
       <h3 className='font-bold text-slate-600 text-xl'>{meal.strMeal}</h3>

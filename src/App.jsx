@@ -15,9 +15,10 @@ function App() {
     try {
       setError("")
 
-      const response = await axios.get("https://www.themealdb.com/api/json/v1/1/search.php?f=a")
-
+     const response = await axios.get("https://www.themealdb.com/api/json/v1/1/search.php?f=a")
+    //  const response = await axios.get("https://api.freeapi.app/api/v1/public/meals?page=1&limit=20")
       setMeals(response.data.meals || [])
+    //setMeals(response.data.data.data)  
     }
     catch (err) {
       console.log("Error:" , err.message)
